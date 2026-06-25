@@ -1,0 +1,438 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;900&display=swap');
+
+/* Guarda colores para reutilizarlos en toda la página */
+:root {
+
+    --fondo-completo:#1a0b2e;    /* cambia el fondo principal de la página */
+    --brillo-fondo:#3d1a5b;    /* cambia el círculo de luz del fondo */
+    --letras-rosas:#ff6fb5;    /* cambia letras rosas y efectos al pasar el mouse */
+    --bordes-rosados:#ffb3d9;    /* cambia bordes de color rosa */
+    --color-textos:#ffffff;    /* cambia el color general de los textos */
+    --textos-secundarios:#d8cfe0;    /* cambia textos menos importantes */
+    --bordes:#2c0635;    /* cambia algunos bordes */
+    --fondo-tarjetas:rgba(255,255,255,.08);    /* cambia el fondo transparente de las cajas */
+    --bordes-tarjetas:rgba(255,255,255,.15);    /* cambia los bordes transparentes de las cajas */
+}
+
+
+/* afecta todos los elementos */
+*{
+    margin:0;    /* quita espacios externos */
+    padding:0;    /* quita espacios internos */
+    box-sizing:border-box;    /* hace que el tamaño incluya el borde y relleno */
+    font-family:Inter,sans-serif;    /* cambia la letra de toda la página */
+}
+
+
+/* permite desplazamiento suave al usar enlaces */
+html{
+    scroll-behavior:smooth;
+}
+
+
+/* cuerpo principal */
+body{
+
+    background:radial-gradient(circle at top,var(--brillo-fondo),transparent 35%),var(--fondo-completo);    /* crea el fondo con una luz arriba */
+    color:var(--color-textos);    /* cambia el color general de letras */
+}
+
+
+/* barra superior */
+header{
+
+    padding:13px 8%;    /* espacio interno arriba y lados */
+}
+
+
+/* organiza los elementos en fila */
+nav{
+
+    display:flex;    /* activa flexbox */
+    justify-content:space-between;    /* separa elementos a los extremos */
+    align-items:center;    /* centra verticalmente */
+}
+
+
+/* nombre de la página */
+.logo{
+
+    font-size:50px;    /* cambia tamaño del texto */
+}
+
+
+/* palabra Cochala */
+.logo span{
+
+    color:var(--letras-rosas);    /* cambia el color rosa */
+}
+
+
+/* listas */
+ul{
+
+    display:flex;    /* coloca elementos en fila */
+    gap:30px;    /* espacio entre elementos */
+    list-style:none;    /* quita los puntos de la lista */
+}
+
+
+/* botón contacto */
+.contactos{
+
+    background:white;    /* cambia fondo del botón */
+    border:1px solid var(--bordes);    /* cambia borde */
+    color:#3d1a5b;    /* cambia color de letra */
+    text-decoration:none;    /* quita la línea del enlace */
+    border-radius:20px;    /* redondea las esquinas */
+    padding:10px 20px;    /* tamaño interno del botón */
+}
+
+
+/* cuando pasas el mouse */
+.contactos:hover{
+
+    background:var(--letras-rosas);    /* cambia el fondo al pasar mouse */
+    color:white;    /* cambia letra */
+}
+
+
+/* sección principal */
+.seccion1{
+
+    display:grid;    /* usa sistema de filas y columnas */
+    grid-template-columns:1fr;    /* crea una columna */
+    align-items:center;    /* centra elementos */
+    padding:3% 8% 0;    /* espacio interno */
+}
+
+
+/* título principal */
+.seccion1 h1{
+
+    font-size:55px;    /* cambia tamaño */
+    margin-bottom:10px;    /* espacio debajo */
+}
+
+
+/* texto debajo */
+.seccion1 p{
+
+    margin:20px 0;    /* espacio arriba y abajo */
+    color:var(--textos-secundarios);    /* cambia color del texto secundario */
+}
+
+/* menu de los botones*/   
+.menunav {
+    position: fixed;  /* fija el menú en la pantalla */
+    top: 100px;         /* distancia desde el borde superior */
+    left: 0;         /* pegado al borde izquierdo */
+    width: 100%;       /* ancho completo de lado a lado */
+    z-index: 1000;      /* pone el menú por encima de todo */
+    transition: top 0.3s ease;  /* animación suave al mover el menú */
+}
+
+/* botones de colección */
+.coleccion {
+    display: flex;              /* alinea los elementos en fila */
+    justify-content: center;    /* centra los elementos horizontalmente */
+    gap: 30px;                  /* separación entre cada elemento */
+    list-style: none;           /* elimina los puntitos de la lista */
+    position: sticky;           /* se queda fijo al hacer scroll */
+    top: 20px;                  /* se congela a 20px del borde superior */
+    flex-wrap: wrap;            /* salta de línea si los elementos no caben */
+}
+
+/* estilos de botones */
+.blusas,.polleras,.justes,.centros,.tullmas,.accesorios,.conjuntos{
+
+    background:transparent;    /* fondo transparente */
+    border:1px solid var(--bordes-rosados);    /* cambia color del borde */
+    color:white;    /* color de letra */
+    text-decoration:none;    /* elimina subrayado */
+    border-radius:20px;    /* redondea esquinas */
+    padding:12px 40px;    /* espacio interno */
+}
+
+
+/* efecto al pasar mouse */
+.blusas:hover,.polleras:hover,.justes:hover,.centros:hover,.tullmas:hover,.accesorios:hover,.conjuntos:hover{
+
+    background:var(--letras-rosas);   /* cambia fondo */
+}
+
+
+/* tarjeta principal */
+.seccion2{
+
+    background:var(--fondo-tarjetas);    /* cambia fondo transparente */
+    border:1px solid var(--bordes-tarjetas);    /* cambia borde transparente */
+    padding:35px;    /* espacio interno */
+    border-radius:25px;    /* redondea esquinas */
+    backdrop-filter:blur(15px);    /* desenfoca lo que está detrás */
+    text-align:center;    /* centra texto */
+    font-size:25px;    /* tamaño del texto */
+}
+
+
+.seccion2 h2{
+
+    font-size:45px;    /* tamaño del título */
+}
+
+
+.seccion2 p{
+
+    margin:10px;    /* espacio del párrafo */
+    color:var(--textos-secundarios);    /* color del texto secundario */
+}
+
+
+/* imagen */
+.banner{
+
+    width:100%;    /* cambia ancho */
+    height:350px;    /* cambia altura */
+    margin-top:15px;    /* separa arriba */
+}
+
+
+/* secciones generales */
+section{
+
+    padding:40px 8%;    /* espacio interno */
+}
+
+
+.titulo,section h2{
+
+    font-size:45px;    /* tamaño del título */
+    margin-bottom:10px;    /* espacio abajo */
+}
+
+
+.cajas1,.cajas2{
+
+    display:grid;    /* activa cuadricula */
+    grid-template-columns:repeat(3,1fr);    /* crea 3 columnas iguales */
+    gap:25px;    /* espacio entre cajas */
+}
+
+
+.caja1,.caja2{
+    background:var(--fondo-tarjetas);    /* fondo de tarjeta */
+    border:1px solid var(--bordes-tarjetas);    /* borde */
+    padding:35px;    /* espacio interno */
+    border-radius:25px;    /* esquinas redondas */
+    backdrop-filter:blur(15px);    /* efecto cristal */
+    min-height:220px;    /* altura mínima */
+}
+/* centra textos dentro de las tarjetas */
+.caja1 h3,.caja2 h3,.caja1 p,.caja2 p{
+    text-align:center;    /* centra el texto */
+}
+
+/* imágenes dentro de las tarjetas */
+.caja1 .img-inicio,.caja2 .img,.caja2 .imagen,.caja2 .images,.caja2 .imgs,.caja2 .imagenes,.caja2 .img-justes,.caja2 .img-tullmas{
+    width:100%;    /* ocupa todo el ancho disponible */
+    height:300px;    /* cambia la altura */
+    border-radius:25px;    /* redondea esquinas */
+}
+
+/* caja de contacto */
+.caja3{
+    background:var(--fondo-tarjetas);    /* fondo de la caja */
+    border:1px solid var(--bordes-tarjetas);    /* borde de la caja */
+    padding:35px;    /* espacio interno */
+    border-radius:25px;    /* esquinas redondas */
+    backdrop-filter:blur(15px);    /* desenfoca el fondo detrás */
+    display:grid;    /* activa grid */
+    grid-template-columns:1.2fr 1fr;    /* primera columna un poco más grande */
+    gap:30px;    /* espacio entre columnas */
+    align-items:start;    /* coloca todo desde arriba */
+}
+
+
+/* bloque donde está la ubicación */
+.estacion{
+    display:flex;    /* activa flex */
+    flex-direction:column;    /* coloca elementos uno debajo de otro */
+    align-items:flex-start;    /* alinea a la izquierda */
+    text-align:left;    /* texto hacia la izquierda */
+}
+
+
+/* título de ubicación */
+.titulo-ubicacion{
+    font-weight:700;    /* pone el texto en negrita */
+    margin-bottom:15px;    /* espacio debajo */
+    color:var(--color-textos);    /* color del texto */
+}
+
+
+/* mapa */
+.estacion iframe{
+    width:100%;    /* ocupa todo el ancho */
+    height:350px;    /* cambia altura */
+    border-radius:20px;    /* redondea esquinas */
+    box-shadow:0 0 15px rgba(0,0,0,0.3);    /* agrega sombra */
+}
+
+
+/* contenedor del carrusel */
+.carrusel-contenedor{
+    position:relative;    /* sirve como referencia para elementos absolute */
+    display:flex;    /* activa flex */
+    align-items:center;    /* centra verticalmente */
+    width:100%;    /* ocupa todo el ancho */
+}
+/* botones de flechas */
+.flecha-btn{
+    position:absolute;    /* permite moverlo libremente dentro del contenedor */
+    top:50%;    /* lo coloca a mitad de altura */
+    transform:translateY(-50%);    /* corrige la posición para centrarlo exactamente */
+    background:rgba(255,255,255,0.12);    /* fondo semitransparente */
+    border:1px solid var(--bordes-tarjetas);    /* borde */
+    color:white;    /* color de icono */
+    font-size:22px;    /* tamaño del icono */
+    width:44px;    /* ancho */
+    height:44px;    /* alto */
+    border-radius:50%;    /* lo convierte en círculo */
+    cursor:pointer;    /* cambia el cursor a mano */
+    z-index:10;    /* lo pone por encima de otros elementos */
+    backdrop-filter:blur(8px);    /* efecto cristal */
+    transition:all 0.3s ease;    /* suaviza cambios */
+    display:flex;    /* activa flex */
+    align-items:center;    /* centra verticalmente */
+    justify-content:center;    /* centra horizontalmente */
+}
+
+/* efecto al pasar el mouse */
+.flecha-btn:hover{
+    background:var(--letras-rosas);    /* cambia color */
+    transform:translateY(-50%) scale(1.1);    /* aumenta ligeramente el tamaño */
+}
+
+/* flecha izquierda */
+.prev{
+    left:-15px;    /* mueve hacia la izquierda */
+}
+/* flecha derecha */
+.next{
+    right:-15px;    /* mueve hacia la derecha */
+}
+/* pie de página */
+.contacto-info {
+    font-weight: 700;
+     margin-top: 20px
+}
+footer{
+    padding:50px;    /* espacio interno */
+    text-align:center;/* centra texto */
+    background:#11041f;   /* color de fondo */
+}
+
+/* tablets y celulares */
+@media(max-width:800px){
+    body{
+        background:radial-gradient(circle at top,#50127a,transparent 45%),#0e051c;        /* cambia fondo para pantallas pequeñas */
+    }
+    .menunav{
+        display:flex !important;       /* oculta el menú flotante */
+        justify-content: center;
+        margin-bottom: 20px;
+        position: static;
+    }
+    .coleccion{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        align-items: center;
+    }
+    .coleccion li{
+        width: 150px;
+    }
+    .coleccion a{
+        display: block;
+        width: 100%;
+        align-items: center;
+    }
+    .cajas1,.cajas2{
+        display:flex !important;        /* cambia grid por flex */
+        flex-direction:row;        /* coloca tarjetas en fila */
+        overflow-x:auto;       /* permite desplazamiento horizontal */
+        scroll-snap-type:x mandatory;/* hace que las tarjetas se alineen automáticamente */
+        gap:0;/* elimina espacios */    
+        padding:10px 0;/* espacio arriba y abajo */    
+        scrollbar-width:none;   /* oculta barra en Firefox */
+    }
+    .cajas1::-webkit-scrollbar,
+    .cajas2::-webkit-scrollbar{
+        display:none;   /* oculta barra */
+    }
+    .caja1,.caja2{
+        min-width:100% !important;/* ocupa todo el ancho */
+        max-width:100% !important;/* limita al ancho completo */
+        scroll-snap-align:center;/* centra la tarjeta */
+        margin-bottom:0;   /* elimina margen inferior */
+    }
+    nav{
+        flex-direction:column;  /* coloca elementos uno debajo de otro */
+        gap:15px;       /* espacio entre elementos */
+    }
+    .logo{
+        font-size:34px;   /* reduce tamaño */
+    }
+    .seccion1{
+        grid-template-columns:1fr;   /* una sola columna */
+        padding-top:30px;   /* espacio arriba */
+        text-align:center;   /* centra texto */
+    }
+    .seccion1 h1{
+        font-size:24px;   /* reduce tamaño */
+    }
+    .cajas3{
+        grid-template-columns:1fr;   /* una sola columna */
+    }
+    .caja3{
+        grid-template-columns:1fr !important;   /* una sola columna */
+        gap:25px;       /* espacio entre elementos */
+        padding:25px;   /* espacio interno */
+    }
+    .estacion{
+        width:100%;   /* ocupa todo el ancho */
+    }
+    .estacion iframe{
+        width:100%;     /* ocupa todo el ancho */
+        height:300px;   /* reduce altura */
+    }
+    .prev{
+        left:10px;   /* mueve dentro de la pantalla */
+    }
+    .next{
+        right:10px;       /* mueve dentro de la pantalla */
+    }
+}
+/* celulares pequeños */
+@media(max-width:440px){
+
+    body{
+        background:radial-gradient(circle at top,#5c0f91,transparent 50%),#0b0317;   /* cambia nuevamente el fondo */
+    }
+    .logo{
+        font-size:30px;   /* reduce tamaño */
+    }
+    .seccion1 h1{
+        font-size:20px;   /* reduce tamaño */
+    }
+    .seccion2 h2{
+        font-size:26px;   /* reduce tamaño */
+    }
+    .banner{
+        height:190px;   /* reduce altura */
+    }
+    section h2,.titulo{
+        font-size:30px   /* reduce tamaño */
+    }
+}
